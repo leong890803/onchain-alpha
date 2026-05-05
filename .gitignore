@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.env
+.idea/
+.vscode/
+*.iml
+.ipynb_checkpoints/
+data/*.csv
+data/*.parquet
+notebooks/scratch_*.ipynb
+live_state/paper_state.json
+live_state/paper_trades.csv
+live_state/paper_log.txt
